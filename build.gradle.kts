@@ -1,10 +1,10 @@
 import org.gradle.api.tasks.testing.logging.TestExceptionFormat
 
 plugins {
-  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.2"
-  kotlin("plugin.spring") version "2.4.21"
-  kotlin("plugin.jpa") version "2.4.21"
-  kotlin("plugin.allopen") version "2.4.21"
+  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.4"
+  kotlin("plugin.spring") version "2.5.0"
+  kotlin("plugin.jpa") version "2.5.0"
+  kotlin("plugin.allopen") version "2.5.0"
 }
 java {
   sourceCompatibility = JavaVersion.VERSION_25
@@ -27,7 +27,7 @@ dependencies {
   implementation("com.beust:klaxon:5.6")
   implementation("com.amazonaws:aws-java-sdk-s3:1.12.797")
   implementation("com.amazonaws:aws-java-sdk-sts:1.12.797")
-  implementation("io.sentry:sentry-spring-boot-starter:8.66.0")
+  implementation("io.sentry:sentry-spring-boot-starter:8.67.0")
   implementation("net.javacrumbs.shedlock:shedlock-spring:7.12.0")
   implementation("net.javacrumbs.shedlock:shedlock-provider-jdbc-template:7.12.0")
   implementation("nz.net.ultraq.thymeleaf:thymeleaf-layout-dialect:4.0.1")
@@ -65,7 +65,7 @@ dependencies {
   testImplementation("org.springframework.security:spring-security-test")
   testImplementation("com.squareup.okhttp3:mockwebserver:5.5.1")
   testImplementation("com.squareup.okhttp3:okhttp:5.5.1")
-  testImplementation("com.microsoft.playwright:playwright:1.65.1")
+  testImplementation("com.microsoft.playwright:playwright:1.65.2")
   testImplementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter-test:3.1.0")
 
   testRuntimeOnly("com.h2database:h2:2.5.252")
